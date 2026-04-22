@@ -24,7 +24,7 @@ Zero dependencies beyond the Go standard library. Single static binary. ~300 lin
 
 ```sh
 # Build
-git clone https://github.com/YOUR_USER/niri-shake-cursor.git
+git clone https://github.com/DavidePrette/niri-shake-cursor.git
 cd niri-shake-cursor
 go build -o niri-shake-cursor .
 
